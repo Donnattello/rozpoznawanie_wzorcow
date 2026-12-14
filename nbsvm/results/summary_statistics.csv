@@ -1,0 +1,13 @@
+type, size, features, dataset
+uni, 10, 5 121.5, RT-s
+uni, 30, 10 353.8, RT-s
+uni, 100, 20 260.5, RT-s
+bi, 10, 19 743.9, RT-s
+bi, 30, 48 465.9, RT-s
+bi, 100, 122 817.5, RT-s
+uni, 10, 14 685.6, RT-2k
+uni, 30, 26 591.4, RT-2k
+uni, 100, 48 403.9, RT-2k
+bi, 10, 88 212.8, RT-2k
+bi, 30, 200 855.8, RT-2k
+bi, 100, 481 300.4, RT-2k
